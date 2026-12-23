@@ -1,0 +1,269 @@
+
+/* =====================================
+   AUTHENTICATION PAGES
+===================================== */
+
+.register-section,
+.login-section {
+    min-height: 85vh;
+    padding: 50px 20px;
+    background: #252231;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+/* =====================================
+   AUTH CONTAINER
+===================================== */
+
+.register-container,
+.login-container {
+    width: 100%;
+    max-width: 480px;
+    padding: 35px 40px;
+    background: #302b3d;
+    border: 1px solid #454052;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    box-sizing: border-box;
+}
+
+/* =====================================
+   HEADINGS
+===================================== */
+
+.register-heading,
+.login-heading {
+    color: #ffffff;
+    text-align: center;
+    font-size: 30px;
+    margin: 0 0 12px;
+}
+
+.register-subheading,
+.login-subheading {
+    color: #d0cbd9;
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 28px;
+}
+
+/* =====================================
+   FORMS
+===================================== */
+
+.register-form,
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.form-group label {
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* =====================================
+   INPUT FIELDS
+===================================== */
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 13px 14px;
+    background: #3b3648;
+    color: #ffffff;
+    border: 1px solid #504a60;
+    border-radius: 9px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.3s ease;
+}
+
+.form-group input {
+    height: 46px;
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 85px;
+}
+
+/* Account Role Dropdown */
+
+.register-form .form-group select {
+    height: 46px;
+    cursor: pointer;
+    appearance: auto;
+}
+
+.form-group select option {
+    background: #3b3648;
+    color: #ffffff;
+}
+
+/* Placeholder */
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: #c5bfce;
+    opacity: 1;
+}
+
+/* Focus Effect */
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: var(--cyan, #19c5d1);
+}
+
+/* =====================================
+   BUTTONS
+===================================== */
+
+.register-btn,
+.login-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 8px;
+    background: var(--cyan, #19c5d1);
+    color: #ffffff;
+    border: none;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.register-btn:hover,
+.login-btn:hover {
+    filter: brightness(1.1);
+    transform: translateY(-2px);
+}
+
+/* =====================================
+   LOGIN / REGISTER LINKS
+===================================== */
+
+.login-link,
+.register-link {
+    color: #d0cbd9;
+    text-align: center;
+    font-size: 14px;
+    margin-top: 25px;
+}
+
+.login-link a,
+.register-link a {
+    color: var(--cyan, #19c5d1);
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.login-link a:hover,
+.register-link a:hover {
+    text-decoration: underline;
+}
+
+/* =====================================
+   ERROR AND SUCCESS MESSAGES
+===================================== */
+
+.error-message {
+    background: #512f3c;
+    color: #ffb6b6;
+    border: 1px solid #804456;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    text-align: center;
+}
+
+.success-message {
+    background: #254638;
+    color: #b8f0d1;
+    border: 1px solid #397457;
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 14px;
+    text-align: center;
+}
+
+/* =====================================
+   LOGIN PAGE TEXT COLORS
+===================================== */
+
+.login-container .login-heading {
+    color: #ffffff !important;
+}
+
+.login-container .login-subheading {
+    color: #d0cbd9 !important;
+}
+
+.login-container .register-link {
+    color: #d0cbd9 !important;
+}
+
+.login-container .register-link a {
+    color: var(--cyan, #19c5d1) !important;
+}
+
+/* =====================================
+   RESPONSIVE DESIGN
+===================================== */
+
+@media (max-width: 600px) {
+
+    .register-section,
+    .login-section {
+        padding: 30px 15px;
+    }
+
+    .register-container,
+    .login-container {
+        padding: 28px 22px;
+    }
+
+    .register-heading,
+    .login-heading {
+        font-size: 26px;
+    }
+}
+.register-form .form-group select {
+    width: 100%;
+    height: 46px;
+    padding: 13px 14px;
+    background: #3b3648;
+    color: #ffffff;
+    border: 1px solid #504a60;
+    border-radius: 9px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.register-form .form-group select option {
+    background: #3b3648;
+    color: #ffffff;
+}

@@ -1,0 +1,289 @@
+
+/* ==============================
+   GLOBAL STYLES
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #292333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+
+/* ==============================
+   NAVIGATION BAR
+============================== */
+
+.navbar {
+    width: 100%;
+    background-color: #29243F;
+    padding: 15px 3.5%;
+    border-bottom: 1px solid #454052;
+}
+
+.navbar-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    flex-wrap: nowrap;
+    width: 100%;
+}
+
+/* Logo */
+
+.logo {
+    flex-shrink: 0;
+}
+
+.logo a {
+    font-size: 27px;
+    font-weight: bold;
+    color: #FFFFFF;
+    letter-spacing: 0.5px;
+    white-space: nowrap;
+}
+
+/* Search Bar */
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    flex: 1;
+    max-width: 420px;
+    margin: 0 auto;
+    min-width: 150px;
+}
+
+.search-bar input {
+    width: 100%;
+    min-width: 0;
+    padding: 12px 18px;
+    background-color: #252231;
+    color: #FFFFFF;
+    border: 1px solid #454052;
+    border-radius: 25px 0 0 25px;
+    outline: none;
+    font-size: 14px;
+}
+
+.search-bar input::placeholder {
+    color: #AAA4B8;
+}
+
+.search-bar input:focus {
+    border-color: #19C5D1;
+}
+
+.search-bar button {
+    padding: 12px 25px;
+    border: none;
+    background-color: #19C5D1;
+    color: #252231;
+    cursor: pointer;
+    border-radius: 0 25px 25px 0;
+    font-size: 14px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.search-bar button:hover {
+    background-color: #12AAB5;
+}
+
+/* Navigation Links */
+
+.navbar-links {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 28px;
+    flex-wrap: nowrap;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+.navbar-links a {
+    display: inline-block;
+    color: #FFFFFF;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.navbar-links a:hover {
+    color: #19C5D1;
+}
+
+
+/* ==============================
+   FOOTER
+============================== */
+
+footer {
+    background-color: #292333;
+    color: #ffffff;
+    padding: 45px 5% 15px;
+}
+
+.footer-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.footer-section h3 {
+    font-size: 19px;
+    margin-bottom: 18px;
+    color: #e4b8f0;
+}
+
+.footer-section p {
+    font-size: 14px;
+    color: #dddddd;
+    max-width: 350px;
+}
+
+.footer-section ul li {
+    margin-bottom: 10px;
+}
+
+.footer-section ul li a {
+    font-size: 14px;
+    color: #dddddd;
+    transition: color 0.3s ease;
+}
+
+.footer-section ul li a:hover {
+    color: #e4b8f0;
+}
+
+.footer-bottom {
+    border-top: 1px solid #51485a;
+    margin-top: 35px;
+    padding-top: 18px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    font-size: 13px;
+    color: #cccccc;
+}
+
+
+/* ==============================
+   RESPONSIVE DESIGN
+============================== */
+
+@media screen and (max-width: 1100px) {
+
+    .navbar-container {
+        gap: 15px;
+    }
+
+    .logo a {
+        font-size: 23px;
+    }
+
+    .navbar-links {
+        gap: 16px;
+    }
+
+    .navbar-links a {
+        font-size: 14px;
+    }
+
+    .search-bar {
+        max-width: 320px;
+    }
+}
+
+@media screen and (max-width: 768px) {
+
+    .navbar {
+        padding: 15px 4%;
+    }
+
+    .navbar-container {
+        flex-direction: column;
+        align-items: center;
+        gap: 18px;
+    }
+
+    .logo {
+        text-align: center;
+    }
+
+    .search-bar {
+        max-width: 100%;
+        width: 100%;
+        margin: 0;
+    }
+
+    .navbar-links {
+        justify-content: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+}
+
+/* =====================================
+   NAVBAR HORIZONTAL ALIGNMENT FIX
+===================================== */
+
+.navbar .navbar-container .navbar-links {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 28px;
+    flex-wrap: nowrap !important;
+    white-space: nowrap;
+    width: auto;
+    flex-shrink: 0;
+}
+
+.navbar .navbar-container .navbar-links a {
+    display: inline-block;
+    color: #FFFFFF !important;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+/* Keep logo, search bar and navigation in one horizontal row */
+
+.navbar .navbar-container {
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: nowrap !important;
+}

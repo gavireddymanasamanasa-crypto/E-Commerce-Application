@@ -1,0 +1,167 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #252231;
+    color: white;
+    padding: 35px 15px;
+}
+
+.container {
+    max-width: 1000px;
+    margin: auto;
+}
+
+.success-card, .card {
+    background: #302B3D;
+    border: 1px solid #454052;
+    border-radius: 15px;
+    padding: 28px;
+    margin-bottom: 22px;
+}
+
+.success-card {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.success-icon {
+    color: #4FAD79;
+    font-size: 65px;
+}
+
+.success-card h1 {
+    color: #4FAD79;
+    margin: 15px 0;
+}
+
+.success-card p {
+    color: #ddd;
+    margin: 10px 0;
+}
+
+.success-card h3 {
+    color: #19C5D1;
+    margin-top: 18px;
+}
+
+.card h2 {
+    color: #19C5D1;
+    margin-bottom: 22px;
+}
+
+.card p {
+    color: #BDB8C9;
+    margin: 15px 0;
+    line-height: 1.5;
+}
+
+.card p strong {
+    display: block;
+    color: white;
+    margin-top: 6px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.product {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 18px 0;
+    border-bottom: 1px solid #454052;
+}
+
+.product:last-child {
+    border-bottom: none;
+}
+
+.product img {
+    width: 100px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 9px;
+}
+
+.product h3 {
+    color: white;
+    margin-bottom: 10px;
+}
+
+.product p {
+    margin: 6px 0;
+}
+
+.product strong {
+    color: #19C5D1;
+}
+
+.summary {
+    background: #EAE4F2;
+    color: #302B3D;
+}
+
+.summary h2 {
+    color: #302B3D;
+}
+
+.summary p {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    color: #514B5C;
+}
+
+.summary p strong {
+    color: #302B3D;
+    margin: 0;
+}
+
+.summary .total {
+    border-top: 1px solid #C7BED1;
+    padding-top: 20px;
+    margin-top: 20px;
+}
+
+.actions {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.actions a {
+    display: inline-block;
+    background: #19C5D1;
+    color: #252231;
+    padding: 14px 30px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.actions a:hover {
+    background: #12AAB5;
+}
+
+@media(max-width: 600px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+
+    .product {
+        align-items: flex-start;
+    }
+
+    .product img {
+        width: 80px;
+        height: 90px;
+    }
+}

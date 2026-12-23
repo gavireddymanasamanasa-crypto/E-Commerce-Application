@@ -1,0 +1,135 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #252231;
+    color: #FFFFFF;
+    min-height: 100vh;
+    padding: 50px 20px;
+}
+
+.profile-container {
+    max-width: 650px;
+    margin: auto;
+    background: #302B3D;
+    border: 1px solid #454052;
+    border-radius: 18px;
+    padding: 35px;
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.profile-avatar {
+    width: 85px;
+    height: 85px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    background: #19C5D1;
+    color: #252231;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 35px;
+    font-weight: bold;
+}
+
+.profile-header h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.profile-header p {
+    color: #BDB8CA;
+}
+
+.form-group {
+    margin-bottom: 22px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 9px;
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #565064;
+    border-radius: 8px;
+    background: #252231;
+    color: white;
+    font-size: 15px;
+    outline: none;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #19C5D1;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.save-btn,
+.back-btn {
+    display: inline-block;
+    padding: 13px 22px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 15px;
+    border: none;
+}
+
+.save-btn {
+    background: #19C5D1;
+    color: #252231;
+    margin-right: 10px;
+}
+
+.back-btn {
+    background: #454052;
+    color: white;
+}
+
+.save-btn:hover {
+    background: #13AEB9;
+}
+
+.back-btn:hover {
+    background: #565064;
+}
+
+.success-message {
+    background: #245C46;
+    color: #B9F5D5;
+    padding: 13px;
+    border-radius: 8px;
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+@media (max-width: 600px) {
+    .profile-container {
+        padding: 22px;
+    }
+
+    .save-btn,
+    .back-btn {
+        width: 100%;
+        text-align: center;
+        margin: 5px 0;
+    }
+}
